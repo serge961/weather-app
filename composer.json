@@ -1,0 +1,19 @@
+{
+    "name": "serge/weather-app",
+    "description": "Our first php application",
+    "require": {
+        "guzzlehttp/guzzle": "^8.0",
+        "vlucas/phpdotenv": "^5.6"
+    },
+    "autoload": {
+        "psr-4": {
+            "Serge\\WeatherApp\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "serge961",
+            "email": "serge96@mail.ru"
+        }
+    ]
+}
