@@ -3,10 +3,6 @@
 namespace Serge\WeatherApp;
 
 use GuzzleHttp\Client;
-use Dotenv\Dotenv;
-
-$dotenv = Dotenv::createImmutable(__DIR__);
-$dotenv->load();
 
 class WeatherService 
 {
@@ -24,6 +20,7 @@ class WeatherService
 
     public function getWeather(string $city): array
     {
+
         $response = $this->client->get($this->apiUrl,[
             'query'=>[
                 'q'=>$city,
