@@ -10,6 +10,11 @@ $dotenv->load();
 $apiKey = $_ENV['WEATHER_API_KEY'];
 $apiUrl = $_ENV['WEATHER_API_URL'];
 
+if($argc < 2){
+    echo "Correct Usage: php weather.php city";
+    exit(1);
+}
+
 $weatherService = new WeatherService($apiKey, $apiUrl);
 
 $city = $argv[1];
